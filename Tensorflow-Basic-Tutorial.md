@@ -5,9 +5,9 @@ TensorFlow is a way of representing computation without actually performing it u
 •	Distributed computation across multiple systems, including GPUs.
 •	Reduced redundency in some computations
 Let’s have a look at this in action. First, a very basic python script:
-`x = 35`
-`y = x + 5`
-`print(y)`
+`x = 35
+y = x + 5
+print(y)`
  
 
 This script basically just says “create a variable x with value 35, set the value of a new variable y to that plus 5, which is currently 40, and print it out”. The value 40 will print out when you run this program. If you aren’t familiar with python, create a new text file called basic_script.py, and copy that code in. Save it on your computer and run it with:
