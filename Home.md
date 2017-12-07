@@ -1,6 +1,6 @@
 # Tensorflow-Tutorial 
-# IF any one is getting problem in installing the tensorflow_ gpu version in windows 10. Then please visit this link :
-# http://sushantprogramming.blogspot.com/2017/12/tensorflowgpu.html --> I explained everything there.
+ IF any one is getting problem in installing the tensorflow_ gpu version in windows 10. Then please visit this link :
+ http://sushantprogramming.blogspot.com/2017/12/tensorflowgpu.html --> I explained everything there.
 Introduction:
 [Tensorflow](www.tensorflow.org) is open source math libary developed by google and openly published at 2009. Since due to it's modern and efficient designed it can make the robust, User-Friendly and machine interactive System.
 
